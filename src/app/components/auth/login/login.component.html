@@ -1,0 +1,22 @@
+<div class="container ">
+  <div class="inner-container">
+    <h1 class="text-center">Login</h1>
+    <form (ngSubmit)="onSubmit(userForm)" #userForm="ngForm">
+      <div class="form-group">
+        <label for="exampleInputEmail1">Email address</label>
+        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email" ngModel name="email" email required>
+      </div>
+      <div class="form-group">
+        <label for="exampleInputPassword1">Password</label>
+        <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password" ngModel name="password" required>
+      </div>
+      <div>
+        <button type="submit" class="btn btn-outline-warning text-warning" [disabled]=!userForm.valid>Submit</button>
+        <span class="float-right">
+          Not a member?
+          <a href="/auth/signup" class="text-warning">Sign up</a>
+        </span>
+      </div>
+    </form>
+  </div>
+</div>

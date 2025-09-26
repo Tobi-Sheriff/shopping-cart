@@ -1,0 +1,10 @@
+<div class="cart-item">
+  <span>
+    {{ cartItem.name }} x
+    {{ cartItem.qty }}</span>:
+  <strong>
+    {{ (cartItem.price * cartItem.qty) | currency: 'USD' }}
+  </strong>
+  <button class="btn btn-outline-success btn-sm font-weight-bold ml-1" (click)="increaseCartQty()">+</button>
+  <button class="btn btn-outline-warning btn-sm font-weight-bold ml-1" (click)="decreaseCartQty()">-</button>
+</div>

@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "email": "fake@mail",
+      "password": "fakepass",
+      "gender": "Male",
+      "username": "admin",
+      "id": 1
+    },
+    {
+      "email": "mymail",
+      "password": "mypassword",
+      "gender": "female",
+      "username": "White",
+      "id": 2
+    },
+    {
+      "email": "lasl",
+      "password": "sasasas",
+      "gender": "male",
+      "username": "Smith",
+      "id": 3
+    },
+    {
+      "email": "sasl",
+      "password": "slanklsnlk",
+      "gender": "male",
+      "username": "Smith",
+      "id": 4
+    },
+    {
+      "email": "sacas",
+      "password": "sacsasacs",
+      "gender": "female",
+      "username": "Jane",
+      "id": 5
+    },
+    {
+      "email": "",
+      "password": "asasa",
+      "gender": "default",
+      "username": "Alice",
+      "id": 6
+    },
+    {
+      "email": "skals@dkcskj",
+      "password": "knscano",
+      "gender": "female",
+      "username": "Charlie",
+      "id": 7
+    },
+    {
+      "email": "sas@sds",
+      "password": "sckldsnol",
+      "gender": "female",
+      "username": "John",
+      "id": 8
+    },
+    {
+      "email": "osamos@sjkdnk",
+      "password": "lndscndo",
+      "gender": "male",
+      "username": "Bob",
+      "id": 9
+    },
+    {
+      "email": "sas@lscondo",
+      "password": "dcsoo",
+      "gender": "default",
+      "username": "Alice",
+      "id": 10
+    },
+    {
+      "email": "sndcsnono@dcs",
+      "password": "dlc scsdls ",
+      "gender": "default",
+      "username": "Brown",
+      "id": 11
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

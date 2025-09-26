@@ -1,0 +1,19 @@
+<div class="alert alert-info" *ngIf="cartItems.length === 0">Your cart is empty</div>
+
+<div *ngIf="cartItems.length > 0">
+  <ul class="list-group">
+    <li class="list-group-item active text-right">
+      <strong>Total</strong>
+      {{ cartTotal | currency: 'USD'}}
+    </li>
+
+    <li class="list-group-item" *ngFor="let item of cartItems">
+      <app-cart-item [cartItem]="item"></app-cart-item>
+    </li>
+  </ul>
+
+  <div class="">
+    <button class="btn btn-danger w-50" (click)="deleteAllCartItems()">Delete Cart</button>
+    <button class="btn btn-success w-50" (click)="checkOut()">Checkout</button>
+  </div>
+</div>

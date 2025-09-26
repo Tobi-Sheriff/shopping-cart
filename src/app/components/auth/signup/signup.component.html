@@ -1,0 +1,32 @@
+<div class="container">
+  <div class="inner-container">
+    <h1 class="text-center">Sing Up</h1>
+    <form (ngSubmit)="createUser(userForm)" #userForm="ngForm">
+      <!-- <form (ngSubmit)="createUser()"> -->
+      <div class="form-group">
+        <label for="exampleInputEmail1">Email address</label>
+        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email" ngModel name="email" email required>
+      </div>
+      <div class="form-group">
+        <label for="exampleInputPassword1">Password</label>
+        <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password" ngModel name="password" required>
+      </div>
+      <div class="form-group">
+        <label for="gender">Select gender</label>
+        <select class="form-control" [ngModel]="defaultOption" name="gender" id="gender">
+          <option value="default">Select your gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+      <div>
+        <button type="submit" class="btn btn-outline-warning text-warning" [disabled]=!userForm.valid>Submit</button>
+        <span class="float-right">
+          Already a member?
+          <a href="/auth/login" class="text-warning">Login</a>
+        </span>
+      </div>
+
+    </form>
+  </div>
+</div>

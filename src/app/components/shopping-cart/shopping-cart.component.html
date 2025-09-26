@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="alert alert-success " role="alert" [hidden]="!checkoutSuccessMessage">
+    Your order has been placed successfully!
+  </div>
+
+  <div class="row">
+    <div class="col-md-9">
+      <app-product-list></app-product-list>
+    </div>
+
+    <div class="col">
+      <app-cart (checkoutSuccessAlert)="checkoutSuccess($event)"></app-cart>
+    </div>
+  </div>
+</div>
